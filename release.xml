@@ -15,7 +15,7 @@
   </project>
   <project name="eigen" path="packages/common/eigen" revision="a92adeca75520f3b84ef844b72b4591749800652"/>
   <project name="ffmpeg" path="packages/common/ffmpeg" revision="6591f3c0b48021f186e142cefc9f2685f7a1d851"/>
-  <project name="groundsdk-android" path="packages/groundsdk-android" remote="unified" revision="f80e59c8da3e1516cf5dda168ad7fde304c67ab7"/>
+  <project name="groundsdk-android" path="packages/groundsdk-android" remote="unified" revision="6dcf1b2bab1ac51b9896eae0faaece0c826f6802"/>
   <project name="groundsdk-product" path="products/groundsdk" remote="unified" revision="2847f4eb9e0d481c2b97c4374471214cf95ed17d">
     <linkfile dest="groundsdk-android" src="android/gradle"/>
   </project>
